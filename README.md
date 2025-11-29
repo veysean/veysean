@@ -23,4 +23,4 @@ I’m passionate about coding, problem-solving, and building impactful projects.
 
 ### 📫 How to reach me
 - [LinkedIn](https://linkedin.com/in/veysean-kem-3430a2205)  
-- [Email](mailto:veyseankem@gmail.com)  
+- veyseankem@gmail.com 
